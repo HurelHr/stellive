@@ -1,0 +1,37 @@
+from decimal import Decimal
+
+# year, delta T(second)
+deltaTs: 'list[list[Decimal]]' = [
+    [Decimal(-500), Decimal(17190)],
+    [Decimal(-400), Decimal(15530)],
+    [Decimal(-300), Decimal(14080)],
+    [Decimal(-200), Decimal(12790)],
+    [Decimal(-100), Decimal(11640)],
+    [Decimal(0), Decimal(10580)],
+    [Decimal(100), Decimal(9600)],
+    [Decimal(200), Decimal(8640)],
+    [Decimal(300), Decimal(7680)],
+    [Decimal(400), Decimal(6700)],
+    [Decimal(500), Decimal(5710)],
+    [Decimal(600), Decimal(4740)],
+    [Decimal(700), Decimal(3810)],
+    [Decimal(800), Decimal(2960)],
+    [Decimal(900), Decimal(2200)],
+    [Decimal(1000), Decimal(1570)],
+    [Decimal(1100), Decimal(1090)],
+    [Decimal(1200), Decimal(740)],
+    [Decimal(1300), Decimal(490)],
+    [Decimal(1400), Decimal(320)],
+    [Decimal(1500), Decimal(200)],
+    [Decimal(1600), Decimal(120)],
+    [Decimal(1700), Decimal(9)],
+    [Decimal(1750), Decimal(13)],
+    [Decimal(1800), Decimal(14)],
+    [Decimal(1850), Decimal(7)],
+    [Decimal(1900), Decimal(-3)],
+    [Decimal(1950), Decimal(29)],
+    [Decimal(1955), Decimal('31.1')],
+    [Decimal(1960), Decimal('33.2')],
+    [Decimal(1965), Decimal('35.7')],
+    [Decimal(1970), Decimal('40.2')]
+]
